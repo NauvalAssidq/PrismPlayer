@@ -7,4 +7,8 @@
     <string name="previous">Previous</string>
     <string name="ready">READY</string>
     <string name="prism_os">THINGS OS</string>
+    <string name="widget_4x1_label">Prism Player (4×1)</string>
+    <string name="widget_2x2_label">Prism Player (2×2)</string>
+    <string name="widget_4x1_desc">Compact horizontal glass playback widget</string>
+    <string name="widget_2x2_desc">Square album art glass playback widget</string>
 </resources>

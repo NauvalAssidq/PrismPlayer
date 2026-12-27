@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -24,15 +23,15 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:orientation="horizontal"
-        android:paddingStart="16dp"
-        android:paddingEnd="12dp"
-        android:paddingTop="8dp"
-        android:paddingBottom="8dp"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp"
         android:gravity="center_vertical">
 
         <RelativeLayout
-            android:layout_width="56dp"
-            android:layout_height="56dp">
+            android:layout_width="60dp"
+            android:layout_height="60dp">
 
             <ImageView
                 android:id="@+id/widget_album_art"
@@ -49,7 +48,7 @@
                 android:layout_alignParentEnd="true"
                 android:src="@drawable/shape_corner_bracket"
                 android:alpha="0.8"
-                app:tint="#FFFFFF" />
+                android:tint="#FFFFFF" />
 
             <ImageView
                 android:layout_width="8dp"
@@ -59,7 +58,7 @@
                 android:rotation="-90"
                 android:src="@drawable/shape_corner_bracket"
                 android:alpha="0.8"
-                app:tint="#FFFFFF" />
+                android:tint="#FFFFFF" />
 
             <ImageView
                 android:layout_width="8dp"
@@ -69,7 +68,7 @@
                 android:rotation="90"
                 android:src="@drawable/shape_corner_bracket"
                 android:alpha="0.8"
-                app:tint="#FFFFFF" />
+                android:tint="#FFFFFF" />
 
             <ImageView
                 android:layout_width="8dp"
@@ -79,7 +78,7 @@
                 android:rotation="180"
                 android:src="@drawable/shape_corner_bracket"
                 android:alpha="0.8"
-                app:tint="#FFFFFF" />
+                android:tint="#FFFFFF" />
 
             <TextView
                 android:id="@+id/widget_no_sig_text"
@@ -88,11 +87,11 @@
                 android:layout_centerInParent="true"
                 android:textColor="#80FFFFFF"
                 android:fontFamily="monospace"
-                android:visibility="gone"/>
+                android:visibility="gone" />
         </RelativeLayout>
 
         <LinearLayout
-            android:layout_width="12dp"
+            android:layout_width="8dp"
             android:layout_height="match_parent" />
 
         <LinearLayout
@@ -106,6 +105,7 @@
                 android:id="@+id/widget_title"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:text="PRISM PLAYER"
                 tools:text="SYSTEM_BREACH_OST"
                 android:textColor="#FFFFFF"
                 android:textSize="14sp"
@@ -119,6 +119,7 @@
                 android:id="@+id/widget_artist"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:text="READY"
                 tools:text="UNKNOWN_ENTITY"
                 android:textColor="#B3FFFFFF"
                 android:textSize="11sp"
@@ -128,13 +129,6 @@
                 android:ellipsize="end"
                 android:textAllCaps="true" />
         </LinearLayout>
-
-        <ImageView
-            android:layout_width="1dp"
-            android:layout_height="32dp"
-            android:layout_marginStart="8dp"
-            android:layout_marginEnd="8dp"
-            android:background="#33FFFFFF" />
 
         <LinearLayout
             android:layout_width="wrap_content"
@@ -150,7 +144,7 @@
                 android:src="@android:drawable/ic_media_previous"
                 android:scaleType="fitCenter"
                 android:padding="6dp"
-                app:tint="#80FFFFFF" />
+                android:tint="#80FFFFFF" />
 
             <ImageButton
                 android:id="@+id/widget_btn_play"
@@ -160,7 +154,7 @@
                 android:src="@android:drawable/ic_media_play"
                 android:scaleType="fitCenter"
                 android:padding="4dp"
-                app:tint="#FFFFFF" />
+                android:tint="#FFFFFF" />
 
             <ImageButton
                 android:id="@+id/widget_btn_next"
@@ -170,8 +164,15 @@
                 android:src="@android:drawable/ic_media_next"
                 android:scaleType="fitCenter"
                 android:padding="6dp"
-                app:tint="#80FFFFFF" />
+                android:tint="#80FFFFFF" />
         </LinearLayout>
     </LinearLayout>
+
+    <ImageView
+        android:id="@+id/widget_glass_border"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"
+        android:src="@drawable/bg_widget_glass_border" />
 
 </RelativeLayout>

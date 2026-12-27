@@ -6,15 +6,15 @@ plugins {
 }
 
 android {
-    namespace = "org.android.prismplayer"
+    namespace = "com.thingsplayer.app"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "org.android.prismplayer"
+        applicationId = "com.thingsplayer.app"
         minSdk = 24
         targetSdk = 36
-        versionCode = 1003
-        versionName = "1.0.0-beta.3"
+        versionCode = 1004
+        versionName = "1.0.0-beta.4"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 

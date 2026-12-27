@@ -6,6 +6,8 @@
         android:maxSdkVersion="32" />
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
         tools:ignore="ScopedStorage" />
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"
+        tools:ignore="ScopedStorage" />
     <uses-permission android:name="android.permission.WAKE_LOCK" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
@@ -14,6 +16,10 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
     <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
     <uses-permission android:name="android.permission.INTERNET" />
+
+    <attribution
+        android:tag="default"
+        android:label="@string/app_name" />
 
     <application
         android:name=".PrismApplication" android:allowBackup="true"
@@ -34,16 +40,26 @@
         </service>
         <receiver
             android:name=".ui.widget.PrismWidgetProvider"
+            android:label="@string/widget_4x1_label"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
-                <action android:name="org.android.prismplayer.ACTION_PLAY_PAUSE" />
-                <action android:name="org.android.prismplayer.ACTION_NEXT" />
-                <action android:name="org.android.prismplayer.ACTION_PREV" />
             </intent-filter>
             <meta-data
                 android:name="android.appwidget.provider"
                 android:resource="@xml/prism_widget_info" />
+        </receiver>
+
+        <receiver
+            android:name=".ui.widget.PrismWidgetProvider2x2"
+            android:label="@string/widget_2x2_label"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/prism_widget_info_2x2" />
         </receiver>
         <activity
             android:name=".MainActivity"
